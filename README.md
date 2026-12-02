@@ -102,6 +102,8 @@ Quando um MAC aparece em mais de uma WLC, o script mantém o registro com mais c
 
 O arquivo `history/wireless_clients_history.csv` mantém a primeira e a última vez em que cada MAC foi observado. Valores `Unknown` em uma nova coleta não apagam os valores conhecidos anteriormente; portanto, os dados preservados podem ser antigos. A pasta `logs/` contém os registros operacionais. Se `--output-dir` for alterado, os logs são gravados em uma pasta `logs` ao lado da pasta de relatórios escolhida.
 
+> **Privacidade:** os relatórios e logs podem conter informações dos clientes e das WLCs. Os diretórios padrão são ignorados pelo Git; se usar caminhos personalizados, revise-os antes de publicar.
+
 ## Limitações e diagnóstico
 
 - A lista de clientes é uma fotografia do momento da consulta. Clientes desconectados podem aparecer somente no histórico de execuções anteriores.
@@ -116,6 +118,3 @@ Para validar os dados, compare a saída do comando de detalhe de um cliente com 
 
 O processo retorna código `0` quando nenhuma WLC apresenta falha geral, `1` se alguma WLC falhar e `2` para argumentos inválidos ou entrada cancelada. Um retorno `0` não garante que todos os campos tenham sido preenchidos ou que não existam erros individuais de clientes.
 
-## Segurança dos arquivos
-
-Os relatórios, o histórico e os logs podem conter dados de infraestrutura e identificação dos clientes. Eles são ignorados pelo Git nos caminhos padrão; revise os arquivos antes de publicá-los. Caminhos personalizados de saída precisam ser protegidos ou adicionados ao `.gitignore` separadamente.
