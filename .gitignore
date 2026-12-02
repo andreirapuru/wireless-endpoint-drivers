@@ -1,0 +1,17 @@
+# Ambientes Python e arquivos temporários
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Resultados locais potencialmente sensíveis
+/reports/
+/history/
+/logs/
+
+# Configurações locais
+.env
+.env.*
+.vscode/
+.idea/
